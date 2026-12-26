@@ -7,6 +7,8 @@ citation-backed responses** — including the relevant manual diagrams.
 Built end-to-end during my Software Engineering internship at **Sandvik Rock
 Tools** (18 May – 30 Jun 2026) and deployed to production on Azure Container Apps.
 
+**[Read the case study →](https://shawsam37.github.io/work/sandevistan/)**
+
 > **Public, sanitized snapshot.** Infrastructure identifiers, the production
 > index name, deployment runbooks, and all manual-derived data have been removed;
 > the system runs against private Azure resources, so there is no public demo.
