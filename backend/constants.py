@@ -1,4 +1,4 @@
-﻿APPROVED_INDEX_FIELDS = [
+APPROVED_INDEX_FIELDS = [
     "id",
     "content",
     "contentVector",

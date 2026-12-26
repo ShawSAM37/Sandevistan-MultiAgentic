@@ -82,7 +82,7 @@ You need your own Azure OpenAI and Azure AI Search resources:
 pip install -r requirements.txt
 cp .env.example .env        # fill in your endpoints, keys, and deployments
 uvicorn backend.app:app --reload            # backend
-streamlit run frontend/streamlit_app.py     # frontend (set ENABLE_DEBUG_ENDPOINTS=true)
+streamlit run frontend/streamlit_app.py     # frontend (ENABLE_DEBUG_ENDPOINTS=true has no auth — keep false outside local dev)
 pytest backend/tests                        # unit tests (no Azure needed)
 ```
 
@@ -92,3 +92,7 @@ pytest backend/tests                        # unit tests (no Azure needed)
 (75 commits in the private repo; this public copy is one squashed snapshot).
 Retrieval quality was evaluated against a curated Q&A dataset
 derived from the manuals (kept private, along with all customer data).
+
+## Author
+
+Sameer Shaw — [shawsam37.github.io](https://shawsam37.github.io) · [GitHub](https://github.com/ShawSAM37)

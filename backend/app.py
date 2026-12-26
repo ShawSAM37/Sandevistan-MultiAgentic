@@ -48,7 +48,7 @@ async def root():
     return {
         "service": settings.app_name,
         "status": "ok",
-        "phase": "phase_1_skeleton",
+        "phase": "sanitized_snapshot",
     }
 
 
